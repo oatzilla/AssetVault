@@ -29,9 +29,9 @@ if [ "$CURRENT_NAME" != "$VERSION" ]; then
   echo "Bumped version: v${CURRENT_NAME} (${CURRENT_CODE}) -> v${VERSION} (${NEXT_CODE})"
 fi
 
-# 2. Run unit tests & assemble arm64-v8a APK
-echo "Running unit tests & building APK..."
-(cd "$ROOT_DIR/android-app" && "$GRADLE_BIN" testDebugUnitTest assembleDebug --no-daemon)
+# 2. Run unit tests & assemble zero-secret arm64-v8a APK for GitHub Releases
+echo "Running unit tests & building zero-secret APK..."
+(cd "$ROOT_DIR/android-app" && "$GRADLE_BIN" testDebugUnitTest assembleDebug -PpublicRelease=true --no-daemon)
 
 APK_SRC="$ROOT_DIR/android-app/app/build/outputs/apk/debug/app-debug.apk"
 APK_RELEASE="/tmp/AssetVault-v${VERSION}.apk"

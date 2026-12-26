@@ -27,8 +27,9 @@ android {
             abiFilters += listOf("arm64-v8a")
         }
 
+        val isPublicRelease = project.hasProperty("publicRelease")
         val apiUrl = localProps.getProperty("ASSETVAULT_API_URL", "https://assetvault-api.joint-replacement.workers.dev")
-        val apiToken = localProps.getProperty("ASSETVAULT_API_TOKEN", "")
+        val apiToken = if (isPublicRelease) "" else localProps.getProperty("ASSETVAULT_API_TOKEN", "")
         val githubRepo = localProps.getProperty("ASSETVAULT_GITHUB_REPO", "oatzilla/AssetVault")
         buildConfigField("String", "CLOUDFLARE_API_URL", "\"$apiUrl\"")
         buildConfigField("String", "CLOUDFLARE_API_TOKEN", "\"$apiToken\"")
