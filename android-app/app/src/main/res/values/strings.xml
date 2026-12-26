@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AssetVault</string>
+    <string name="widget_label">AssetVault — รายการใกล้ครบกำหนด</string>
+    <string name="autofill_service_label">AssetVault กรอกบัตร &amp; ข้อมูลอัตโนมัติ</string>
+    <string name="tile_quick_copy_label">AssetVault คัดลอกด่วน</string>
+    <string name="shortcut_ai_scan_short">AI สแกนรูป</string>
+    <string name="shortcut_ai_scan_long">ถ่ายรูปให้ AI คัดแยกอัตโนมัติ</string>
+    <string name="shortcut_qr_short">สแกน QR</string>
+    <string name="shortcut_qr_long">สแกนป้าย QR อุปกรณ์/รถ</string>
+    <string name="shortcut_copy_short">คัดลอกด่วน</string>
+    <string name="shortcut_copy_long">คัดลอกเลขบัตร/ทะเบียน/มิเตอร์</string>
+    <string name="shortcut_fuel_short">น้ำมัน / EV</string>
+    <string name="shortcut_fuel_long">บันทึกเติมน้ำมันหรือชาร์จ EV</string>
+</resources>

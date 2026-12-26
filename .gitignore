@@ -1,0 +1,23 @@
+# Secrets & local configs (NEVER commit!)
+.env
+.env.*
+cloudflare-api/.env*
+android-app/local.properties
+*.jks
+*.keystore
+*.pem
+
+# Build outputs & caches
+android-app/.gradle/
+android-app/.kotlin/
+android-app/build/
+android-app/app/build/
+*.apk
+*.aab
+node_modules/
+.wrangler/
+
+# OS / IDE metadata
+.DS_Store
+.idea/
+*.iml

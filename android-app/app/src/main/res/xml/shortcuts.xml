@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="ai_smart_scan"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_ai_scan_short"
+        android:shortcutLongLabel="@string/shortcut_ai_scan_long">
+        <intent
+            android:action="com.assetvault.app.ACTION_AI_SCAN"
+            android:targetPackage="com.assetvault.app"
+            android:targetClass="com.assetvault.app.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="qr_scan"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_qr_short"
+        android:shortcutLongLabel="@string/shortcut_qr_long">
+        <intent
+            android:action="com.assetvault.app.ACTION_QR_SCAN"
+            android:targetPackage="com.assetvault.app"
+            android:targetClass="com.assetvault.app.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="quick_copy"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_copy_short"
+        android:shortcutLongLabel="@string/shortcut_copy_long">
+        <intent
+            android:action="com.assetvault.app.ACTION_QUICK_COPY"
+            android:targetPackage="com.assetvault.app"
+            android:targetClass="com.assetvault.app.MainActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="fuel_log"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_fuel_short"
+        android:shortcutLongLabel="@string/shortcut_fuel_long">
+        <intent
+            android:action="com.assetvault.app.ACTION_FUEL_LOG"
+            android:targetPackage="com.assetvault.app"
+            android:targetClass="com.assetvault.app.MainActivity" />
+    </shortcut>
+</shortcuts>
